@@ -2,7 +2,11 @@ Shopping App Project
 
 Welcome to the Shopping App! This is a simple mobile app built using React Native where you can browse products, add them to your cart, and place orders. This guide will help you set up the project, understand what it does, how to use it, and ideas to make it better in the future.
 
+for project runnign proof you can see below google drive screen recording link
+https://drive.google.com/file/d/1rh5XX_02FCG4o8haySUc45jNkZpCEuu5/view?usp=drive_link
 
+for accessign project zip from google drive
+https://drive.google.com/file/d/1vftCieZBSdWBoFS_m8-5zo5WI5fTWD_Q/view?usp=drive_link
 
 For download this project in your maching you can use this github link
 https://github.com/princekasundra/ecommerceexpo 

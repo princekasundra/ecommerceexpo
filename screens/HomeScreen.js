@@ -41,9 +41,12 @@ const HomeScreen = () => {
   };
 
   const handleGoToShopping = () => {
-  
       navigation.navigate('RequestProduct', { products });
-    
+   
+  };
+
+  const handleGoToProfile = () => {
+    navigation.navigate('Profile');
   };
 
   if (loading) return <LoadingSpinner />;
@@ -58,6 +61,7 @@ const HomeScreen = () => {
       >
         <Text style={styles.bannerText}>Welcome to Your Store</Text>
       </ImageBackground>
+
       <TextInput
         style={styles.searchInput}
         placeholder="Search products..."
@@ -79,10 +83,17 @@ const HomeScreen = () => {
       />
 
       <TouchableOpacity
-        style={[styles.shoppingButton,]}
+        style={[styles.shoppingButton]}
         onPress={handleGoToShopping}
       >
         <Text style={styles.shoppingButtonText}>Go to Shopping</Text>
+      </TouchableOpacity>
+
+      <TouchableOpacity
+        style={styles.profileButton}
+        onPress={handleGoToProfile}
+      >
+        <Text style={styles.profileButtonText}>Profile</Text>
       </TouchableOpacity>
     </View>
   );
@@ -128,14 +139,14 @@ const styles = StyleSheet.create({
     elevation: 2,
   },
   listContent: {
-    paddingBottom: 80,
+    paddingBottom: 120, 
   },
   shoppingButton: {
     backgroundColor: '#007bff',
     borderRadius: 10,
     paddingVertical: 15,
     marginHorizontal: 15,
-    marginBottom: 20,
+    marginBottom: 10,
     alignItems: 'center',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
@@ -148,6 +159,24 @@ const styles = StyleSheet.create({
     opacity: 0.6,
   },
   shoppingButtonText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
+  profileButton: {
+    backgroundColor: '#007bff',
+    borderRadius: 10,
+    paddingVertical: 15,
+    marginHorizontal: 15,
+    marginBottom: 20,
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.2,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  profileButtonText: {
     color: '#fff',
     fontSize: 16,
     fontWeight: 'bold',
